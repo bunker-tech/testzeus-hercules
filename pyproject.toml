@@ -18,7 +18,7 @@ python = "<3.13,>=3.10"
 nest-asyncio = "^1.6.0"
 
  
-pillow = "^10.3.0"
+pillow = ">=10.3,<13.0"
 playwright = "<=1.49.0"
 pydantic = "^2.6.2"
 python-dotenv = "^1.0.0"
